@@ -7,7 +7,7 @@ soong_namespace {
         "device/xiaomi/yuechu",
         "device/xiaomi/mt6895-common",
         "vendor/xiaomi/mt6895-common",
-        "vendor/xiaomi/libmali-r54",
+        "vendor/xiaomi/yuechu/libmali-r54",
         "hardware/mediatek",
         "hardware/mediatek/libion_mtk",
         "hardware/mediatek/libmtkperf_client",
